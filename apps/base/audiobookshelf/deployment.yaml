@@ -41,12 +41,12 @@ spec:
             claimName: audiobookshelf-metadata
         - name: audiobooks
           nfs:
-            server: 192.168.1.95
+            server: 100.69.130.56
             path: /srv/audiobookshelf/audiobooks
             readOnly: true
 
         - name: podcasts
           nfs:
-            server: 192.168.1.95
+            server: 100.69.130.56
             path: /srv/audiobookshelf/podcasts
             readOnly: true
