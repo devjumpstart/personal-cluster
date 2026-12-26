@@ -15,7 +15,7 @@ spec:
         app: audiobookshelf
     spec:
       containers:
-      - image: ghcr.io/advplyr/audiobookshelf:3.0.0
+      - image: ghcr.io/advplyr/audiobookshelf:3.0.1
         name: audiobookshelf
         ports:
           - containerPort: 80
