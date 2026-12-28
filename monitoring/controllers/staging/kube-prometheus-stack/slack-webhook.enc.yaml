@@ -1,0 +1,22 @@
+apiVersion: v1
+data:
+    webhook-url: ENC[AES256_GCM,data:pv54h7ykKx/YfLDVWh4hHpyr4WFJ4gE8skUf2eMkNQ50sHU3luFH9LY4nzHP0ZKhX7Nt5bzZvGjkZEcRgU3cjqKEuaogCCv2tRxJLUSpcZ1czC5WjLR8ex2crlXFcjlUaneOQ5j9edMe6kwP,iv:L2bFkYzzs2G+TYDYmjlQf9hRm8I4Nx0fvSSg6xvvQN0=,tag:nbW8PFnVLSWDSqjdk3LLiw==,type:str]
+kind: Secret
+metadata:
+    name: alertmanager-slack
+    namespace: monitoring
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBxUENra0docWY0REpjS2Vz
+            Q016YnQ5cG1pdWM2Tnk4MlVpbGVjcnNXVW5rCkFHSVZqQ2VSWkIxYWk1clFRUnI4
+            QytzYnRQNncweDNsWlkvM0NQaUNYUjQKLS0tIFk4bU1NQllDK3FVSFVreFlmTVdQ
+            UmlucHZ6dk5Ka2YyTCt6am0wTFlTUVUKqmKERv3rEEsruyOhOLBIWHjsOJZ4PXpF
+            f/HWD0j9OJM7UraGGQEwfkUAey2w5KmJ/FRZ+5gBf5abqnkQ//bRrA==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1caym0gc3knvhaqp4sym5l2lznrua04pjw648rl607rzkwgy2xelq9el2nn
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-12-28T11:59:19Z"
+    mac: ENC[AES256_GCM,data:j8GJENZXpjf/wJWwJebFnRK3i/PaSji1jGk2CAWXtfm6qzNY6uGsivmRJyyvhw+fi0uZDWDVj2qyfqCA/ZiXyix/gj/S6m+YSbZexqVjitQaFLYDivZEUEL1gAw7HkqT54WkWzfyio+QkDjfpB8YFKPT9hniVfmPcnCMPYMN7w0=,iv:VuTEEdMiwxmI1xnWN0qua3Z5NwknDbhcDUZPnUe/cEY=,tag:rPz9R+EZwD9Xicg04qRolg==,type:str]
+    version: 3.13.3
