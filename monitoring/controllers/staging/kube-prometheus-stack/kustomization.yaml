@@ -5,6 +5,7 @@ namespace: monitoring
 resources:
   - ../../base/kube-prometheus-stack
   - admin-password.enc.yaml
+  - slack-webhook.enc.yaml
 
 patches:
   - path: release-patch.yaml
