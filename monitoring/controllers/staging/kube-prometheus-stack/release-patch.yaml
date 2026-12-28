@@ -11,6 +11,15 @@ spec:
         ingressClassName: traefik
         hosts:
           - grafana.olakunle.ca
+    # K3s exposes these metrics through its shared registry.
+    kubeScheduler:
+      enabled: false
+
+    kubeControllerManager:
+      enabled: false
+
+    kubeProxy:
+      enabled: false
   valuesFrom:
     - kind: Secret
       name: grafana-admin-password
